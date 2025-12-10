@@ -1,0 +1,6 @@
+pages/
+    index.js
+next.config.js
+package.json
+sql/
+    setup.sql
